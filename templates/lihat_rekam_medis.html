@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title>Rekam Medis Anda</title></head>
+<body>
+  <h2>Daftar Rekam Medis</h2>
+  {% if daftar %}
+    <form method="POST">
+      <label>Pilih Transaksi:</label><br>
+      <select name="hash">
+        {% for tx in daftar %}
+          <option value="{{ tx.hash }}">
+            {{ tx.timestamp }} - {{ tx.signer }}
+          </option>
+        {% endfor %}
+      </select><br><br>
+      <input type="submit" value="Lihat Rekam Medis">
+    </form>
+  {% else %}
+    <p>Tidak ada rekam medis ditemukan.</p>
+  {% endif %}
+  <br><a href="/dashboard_pasien"> Kembali</a>
+</body>
+</html>

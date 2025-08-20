@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login - Rekam Medis</title>
+</head>
+<body>
+  <h2>Selamat Datang</h2>
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+      <ul>
+        {% for message in messages %}
+          <li style="color:red;">{{ message }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endwith %}
+  <form method="POST" action="/login">
+    <label>Username:</label><br>
+    <input type="text" name="username" required><br>
+    <label>Password:</label><br>
+    <input type="password" name="password" required><br>
+    <label>Login sebagai:</label><br>
+    <select name="role">
+      <option value="dokter">Dokter</option>
+      <option value="pasien">Pasien</option>
+    </select><br><br>
+    <input type="submit" value="Login">
+  </form>
+</body>
+</html>

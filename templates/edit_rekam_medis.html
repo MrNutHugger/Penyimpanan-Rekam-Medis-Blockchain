@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Edit Rekam Medis</title></head>
+<body>
+  <h2>Edit Rekam Medis</h2>
+  <form method="POST">
+    <label>Subjective:</label><br><textarea name="subjective">{{ record.subjective }}</textarea><br>
+    <label>Objective:</label><br><textarea name="objective">{{ record.objective }}</textarea><br>
+    <label>Assessment:</label><br><textarea name="assessment">{{ record.assessment }}</textarea><br>
+    <label>Plan:</label><br><textarea name="plan">{{ record.plan }}</textarea><br>
+    <input type="submit" value="Simpan Perubahan">
+  </form>
+  <br><a href="/mempool"> Kembali</a>
+</body>
+</html>

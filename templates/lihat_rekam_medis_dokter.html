@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head><title>Lihat Rekam Medis Pasien</title></head>
+<body>
+  <h2>Lihat Rekam Medis Pasien</h2>
+
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+      <ul>
+        {% for message in messages %}
+          <li style="color:red;">{{ message }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endwith %}
+
+  <form method="POST">
+    <label>Pilih Pasien:</label><br>
+    <select name="pasien">
+      {% for pasien in pasien_list %}
+        <option value="{{ pasien }}">{{ pasien }}</option>
+      {% endfor %}
+    </select><br><br>
+
+    <label>Password Pasien:</label><br>
+    <input type="password" name="password" required><br><br>
+
+    <input type="submit" value="Lihat Rekam Medis">
+  </form>
+
+  <br><a href="/dashboard_dokter"> Kembali</a>
+</body>
+</html>

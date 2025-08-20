@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Detail Rekam Medis</title></head>
+<body>
+  <h2>Detail Rekam Medis</h2>
+  <p><strong>Record ID:</strong> {{ tx.record_id }}</p>
+  <p><strong>Dari:</strong> {{ tx.signerAddress }}</p>
+  <hr>
+  <p><strong>Subjective:</strong><br>{{ record.subjective }}</p>
+  <p><strong>Objective:</strong><br>{{ record.objective }}</p>
+  <p><strong>Assessment:</strong><br>{{ record.assessment }}</p>
+  <p><strong>Plan:</strong><br>{{ record.plan }}</p>
+  <hr>
+  <a href="/lihat_rekam_medis"> Kembali ke daftar</a>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "dokter": {
+    "dokterA": {
+      "password": "dokter123",
+      "address": "0xDOKTERA",
+      "private_key": "WpvyxjbmmqPeydYJPZFE+u60ybKPSayQ0GX5ns0BX3I=",
+  "public_key": "jho2NDoGqvhDTTAcfEqlL6RqtvUd1lgyyqsO8KZKTiUopSFMF5RGVeGrECWZNcW0Eqrb1NpxQjjH5v0RysBFXg=="
+    },
+    "dokterB": {
+      "password": "dokter456",
+      "address": "0xDOKTERB",
+       "private_key": "NgGZLCst1LQTREn3sNPxe6JXaJG1whEQN8HM6iITUMA=",
+  "public_key": "926z83waGre2zbceRdME6BWHusE5r60GaFNfQOTllIeg2n4Mm2neDJ/ctclgM1WiUlibnaBpVe/VlaEUlznTyA=="
+    },
+    "dokterC": {
+      "password": "dokter789",
+      "address": "0xDOKTERC",
+      "private_key": "XKH/nkx2rUtBCu5IXfiOq/dLIp7Pf85otG+ntk/GJnQ=",
+  "public_key": "y8YHDoW/fPQckHYDbLdJM2jgXLTuW14tFJ2jqGh4uW8dz2WqaVNWuQNakSf2Bd+LEX0QHcEjZEl17cD8ZWeozw=="
+    }
+  },
+  "pasien": {
+    "pasienA": {"password": "pasien123", "address": "0xPASIENA"},
+    "pasienB": {"password": "pasien456", "address": "0xPASIENB"},
+    "pasienC": {"password": "pasien789", "address": "0xPASIENC"}
+  }
+}

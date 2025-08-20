@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>Blockchain</title></head>
+<body>
+  <h2>Blockchain</h2>
+  {% for block in chain %}
+  <div>
+    <p><strong>Index:</strong> {{ block.index }}</p>
+    <p><strong>Timestamp:</strong> {{ block.timestamp }}</p>
+    <p><strong>Prev Hash:</strong> {{ block.prev_hash }}</p>
+    <p><strong>Hash:</strong> {{ block.hash }}</p>
+    <p><strong>Transaksi:</strong></p>
+    {% for tx in block.transactions %}
+      <div style="border:1px solid #ccc; margin:10px; padding:10px;">
+        <p><strong>Record ID:</strong> {{ tx.record_id }}</p>
+        <p><strong>Patient:</strong> {{ tx.patientAddress }}</p>
+        <p><strong>Signer:</strong> {{ tx.signerAddress }}</p>
+        <p><strong>Timestamp:</strong> {{ tx.timestamp }}</p>
+        <p><strong>Authorization Status:</strong> {{ tx.authorization.status }}</p>
+      </div>
+    {% endfor %}
+  </div>
+{% endfor %}
+  <a href="/dashboard_dokter"> Kembali</a>
+</body>
+</html>

@@ -1,0 +1,120 @@
+[
+  {
+    "index": 0,
+    "merkle_root": null,
+    "validator_address": null,
+    "block_signature": null,
+    "transactions": [],
+    "timestamp": 0,
+    "prev_hash": "0",
+    "hash": "39fb9ecdda0f6c85669680b3f982cf0f73409685024191ddd32399b900dad505"
+  },
+  {
+    "index": 1,
+    "merkle_root": "120fb8a55604fda9b87f3ef35dbe90ce102be03c0713146df5dce928abaef300",
+    "validator_address": "0xVALIDATOR5001",
+    "block_signature": "obPXNGjNhz2SKsqzZq8Yhgeby/GvMR31Z9Dh/U8GkCzlZ1y2OTw4PhWah7JxbaRNP3DnzKo6kBJSOjEH9x4obg==",
+    "transactions": [
+      {
+        "authorization": {
+          "aes_key": "eEIq1rFeNnkVgwPkqp60v41UAz9flk7AVga9Hvfoorg=",
+          "patient_username": "pasienA",
+          "status": "authorized"
+        },
+        "encryptedSymmetricKey": {
+          "ciphertext": "WcRmYBvQ7VC0CkzeQovfE0BovmQ/PnMRgUqTUy9V/jr3PM+y3zByhChKm20=",
+          "nonce": "XJUIe8OlKuAcpEpIjz6o4w==",
+          "tag": "VhM35IZxGy4UlA8r3OUD+w=="
+        },
+        "hash": "120fb8a55604fda9b87f3ef35dbe90ce102be03c0713146df5dce928abaef300",
+        "record_id": "e4d6cac4-77a7-40df-9944-a5818c3c6ea1",
+        "signature": "+e9ctNHFWp8fVmhQwoAD1f9u4A7f05giRRIJf5T8vgINRxRQROkrdWE1Q5DFzpfOv7dLRaEGE4LI5MvdLe3hzA==",
+        "signed_data": {
+          "encryptedMedicalRecordData": {
+            "ciphertext": "tyKSYF4IWhTYa6BtsPZCGBocWoh1YmO5b3PAokaUZf6N22rMkYdpp13YhdIGVPGTfTrWC0z9xSZ+ZfdO4u/ZraGzYBKEfrPwAWrlvaVN05Ewkxq7QP184tCiZWyNl7V7wmOI/U3Hk7YJatvHGUnlaChpoMILlG0O0JE+JA==",
+            "nonce": "bOoal/Jc+BbXd0FS51n9Ww==",
+            "tag": "Nqxz3W3Q4m+zDmgi60Dlpw=="
+          },
+          "patientAddress": "0xPASIENA"
+        },
+        "signerAddress": "0xDOKTERA",
+        "timestamp": 1754365822.758673
+      }
+    ],
+    "timestamp": 1754365983.0912569,
+    "prev_hash": "39fb9ecdda0f6c85669680b3f982cf0f73409685024191ddd32399b900dad505",
+    "hash": "652ad288e3afba0962ec334f909f01cb199cf57498d5f89e1c3f811f9740c5ee"
+  },
+  {
+    "index": 2,
+    "merkle_root": "e921beb3799843c2483441645f990625cb317de7b8a5df6be3e84ebf983a8fd6",
+    "validator_address": "0xVALIDATOR5001",
+    "block_signature": "wGLJcbcHXCQrJFTIHVYhrbyW1eeeD83rLwAKzpu5JG7EC6E9bDE2hZsm0feaViV1Txr6o/ky9O0yPvcTPXvBZQ==",
+    "transactions": [
+      {
+        "authorization": {
+          "aes_key": "kXnNXHEf9KkiHeuRQCXEB2t9MntgVnPwNN0oVCamszQ=",
+          "patient_username": "pasienB",
+          "status": "authorized"
+        },
+        "encryptedSymmetricKey": {
+          "ciphertext": "4dym3j128KH1kZyEpRJg8C9Xt/e6hAZBuX3KBH8JXbRQapCmy8oj//O0J/4=",
+          "nonce": "MMVRCwPUQqD7esfjaNBnmA==",
+          "tag": "1F3sMLTiWzcK04tBVqfZfA=="
+        },
+        "hash": "e921beb3799843c2483441645f990625cb317de7b8a5df6be3e84ebf983a8fd6",
+        "record_id": "d4e9e883-a1db-40c9-9466-114749c7729b",
+        "signature": "5CgLMWMJTmMRePK04qU9NG3gQmL5FlxKZ8mtvRAPwJWaJri1opVXITXfBLs/rWqtt9O+P9KKaNqbSIv3eN/ciA==",
+        "signed_data": {
+          "encryptedMedicalRecordData": {
+            "ciphertext": "FURPmwvyM/2xIpRBWW4tQt6ZGJBqS5DjoHo54CzMj33STqOm+6zgecfrUgSUmwbFepYkonREDYmeKhO2K3mmyEjsFZvq6xYBvPohMN5Nu53mu1qrybsO6Oki6RehTIA69FuHlya21fbbKyGPsZfEPzKdlnPwkxAKf/QV67JvcjQoqc1NBbUhISED0pQG",
+            "nonce": "MlvsdZkID7yjc3z2yCb8lg==",
+            "tag": "2xrX9Ep45ps6aZXiYmzmIA=="
+          },
+          "patientAddress": "0xPASIENB"
+        },
+        "signerAddress": "0xDOKTERA",
+        "timestamp": 1754365876.4235773
+      }
+    ],
+    "timestamp": 1754366013.1070008,
+    "prev_hash": "652ad288e3afba0962ec334f909f01cb199cf57498d5f89e1c3f811f9740c5ee",
+    "hash": "73caf56400e5b909a6b075f2ef836eb1d392372591f9c1b169d1b13e63fa5ef9"
+  },
+  {
+    "index": 3,
+    "merkle_root": "a7bcc3d840cfb1a02114e8a07f9c4228bbc69f6aff81c57e1bfd57c9bfe18943",
+    "validator_address": "0xVALIDATOR5001",
+    "block_signature": "orX254uDtpPZnFdunkGHreyEj9UB6DwCpKYy5dlbjh9eF68fwUIypxTfCpaQr1mPKbC9/RXR/qsGAr/1fPTc2Q==",
+    "transactions": [
+      {
+        "record_id": "c3b3d6a0-2558-4345-b1d6-3c6a91c3587a",
+        "signerAddress": "0xDOKTERB",
+        "timestamp": 1754365958.4708626,
+        "signed_data": {
+          "patientAddress": "0xPASIENA",
+          "encryptedMedicalRecordData": {
+            "ciphertext": "QSGYn566zqKtQu/KNMOtC2U5S+dh1EdcnkeCfdUPP/je9zDiAuFJmwFmf3KujuoG2aNuqb/wY5r06NKXsWcp7WDCI4N4vFoVEpNcGu9bkyd5hdG04QnOff9nSfOZ7VvSG+RYNgdNF/RqyNxa+Q==",
+            "nonce": "fJRSP4tW4M1zxOb+H6FXlg==",
+            "tag": "GJ2yEeu8JM92AX+uphTH1g=="
+          }
+        },
+        "authorization": {
+          "status": "authorized",
+          "aes_key": "3oua+e2V13Ahmj7MusknolldXbW2PuvpALISCV1rNsI=",
+          "patient_username": "pasienA"
+        },
+        "encryptedSymmetricKey": {
+          "ciphertext": "aN9iex8+vTwBNia5JtjbGkJOY1LasCfpeNha8ksm3nJqjj1jnVVyNLttcss=",
+          "nonce": "s0bpZBA5e+Ubc7GVImYtcg==",
+          "tag": "SDKL9J/Hb++1NaYPgeTEkw=="
+        },
+        "hash": "a7bcc3d840cfb1a02114e8a07f9c4228bbc69f6aff81c57e1bfd57c9bfe18943",
+        "signature": "/sOxjt2lII/WAIr1zod9h5DL0Rg6kpS4zym+c41SGW9r79jyIs8RTU5OF8rgr6Rz6/6WIaWzXxkL1Set+uUv5Q=="
+      }
+    ],
+    "timestamp": 1754375379.9658253,
+    "prev_hash": "73caf56400e5b909a6b075f2ef836eb1d392372591f9c1b169d1b13e63fa5ef9",
+    "hash": "2200d8f612c15106250b8c5b95e917403b923d28438fbf97bf6de2978349e30a"
+  }
+]

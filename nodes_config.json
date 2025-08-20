@@ -1,0 +1,16 @@
+{
+  "5001": {
+    "self_port": 5001,
+    "peers": ["http://localhost:5002", "http://localhost:5003"],
+    "is_validator": true,
+    "validator_key_file": "data/validator_keys_5001.json"
+  },
+  "5002": {
+    "self_port": 5002,
+    "peers": ["http://localhost:5001", "http://localhost:5003"]
+  },
+  "5003": {
+    "self_port": 5003,
+    "peers": ["http://localhost:5001", "http://localhost:5002"]
+  }
+}

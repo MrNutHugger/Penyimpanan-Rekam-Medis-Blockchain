@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>Rekam Medis Pasien: {{ pasien }}</title></head>
+<body>
+  <h2>Rekam Medis Pasien: {{ pasien }}</h2>
+
+  {% if hasil %}
+    {% for item in hasil %}
+      <div style="border:1px solid #ccc; margin:10px; padding:10px;">
+        <p><strong>Record ID:</strong> {{ item.tx.record_id }}</p>
+        <p><strong>Dari Dokter:</strong> {{ item.tx.signerAddress }}</p>
+        <p><strong>Tanggal:</strong> {{ item.tx.timestamp }}</p>
+        <hr>
+        <p><strong>Subjective:</strong><br>{{ item.record.subjective }}</p>
+        <p><strong>Objective:</strong><br>{{ item.record.objective }}</p>
+        <p><strong>Assessment:</strong><br>{{ item.record.assessment }}</p>
+        <p><strong>Plan:</strong><br>{{ item.record.plan }}</p>
+      </div>
+    {% endfor %}
+  {% else %}
+    <p>Tidak ada rekam medis ditemukan.</p>
+  {% endif %}
+
+  <br><a href="/dashboard_dokter"> Kembali</a>
+</body>
+</html>

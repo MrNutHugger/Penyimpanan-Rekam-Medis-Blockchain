@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head><title>Otorisasi Rekam Medis</title></head>
+<body>
+  <h2>Otorisasi Rekam Medis</h2>
+
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}
+      <ul>
+        {% for message in messages %}
+          <li style="color:red;">{{ message }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endwith %}
+
+  {% if daftar %}
+    {% for tx in daftar %}
+      <div style="border:1px solid #ccc; margin:10px; padding:10px;">
+        <p><strong>Record ID:</strong> {{ tx.record_id }}</p>
+        <p><strong>Dari:</strong> {{ tx.signerAddress }}</p>
+        <p><strong>Tanggal:</strong> {{ tx.timestamp }}</p>
+
+        {% if tx.record %}
+        <hr>
+        <p><strong>Subjective:</strong><br>{{ tx.record.subjective }}</p>
+        <p><strong>Objective:</strong><br>{{ tx.record.objective }}</p>
+        <p><strong>Assessment:</strong><br>{{ tx.record.assessment }}</p>
+        <p><strong>Plan:</strong><br>{{ tx.record.plan }}</p>
+        {% else %}
+        <p style="color:red;">Gagal mendekripsi rekam medis.</p>
+        {% endif %}
+
+        <hr>
+        <form method="POST" style="display:inline-block;">
+          <input type="hidden" name="action" value="authorize">
+          <input type="hidden" name="hash" value="{{ tx.hash }}">
+          <label>Password Anda:</label><br>
+          <input type="password" name="password" required><br>
+          <input type="submit" value=" Otorisasi">
+        </form>
+
+        <form method="POST" style="display:inline-block; margin-left:20px;">
+          <input type="hidden" name="action" value="reject">
+          <input type="hidden" name="hash" value="{{ tx.hash }}">
+          <input type="submit" value=" Tolak Otorisasi" onclick="return confirm('Yakin menolak permintaan ini?')">
+        </form>
+      </div>
+    {% endfor %}
+  {% else %}
+    <p>Tidak ada permintaan otorisasi.</p>
+  {% endif %}
+
+  <br><a href="/dashboard_pasien"> Kembali</a>
+</body>
+</html>

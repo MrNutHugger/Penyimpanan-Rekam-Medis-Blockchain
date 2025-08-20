@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head><title>Mempool</title></head>
+<body>
+  <h2>Transaksi Pending (Mempool)</h2>
+  {% if mempool %}
+    {% for tx in mempool %}
+      <div style="border:1px solid #000; padding:10px; margin-bottom:10px;">
+        <!-- Ganti bagian <pre>...</pre> dengan kode yang baru -->
+        <p><strong>Record ID:</strong> {{ tx.record_id }}</p>
+        <p><strong>Patient:</strong> {{ tx.signed_data.patientAddress }}</p>
+        <p><strong>Signer:</strong> {{ tx.signerAddress }}</p>
+        <p><strong>Status:</strong> {{ tx.authorization.status }}</p>
+
+        {% if tx.decrypted_record %}
+          <hr>
+          <p><strong>Subjective:</strong> {{ tx.decrypted_record.subjective }}</p>
+          <p><strong>Objective:</strong> {{ tx.decrypted_record.objective }}</p>
+          <p><strong>Assessment:</strong> {{ tx.decrypted_record.assessment }}</p>
+          <p><strong>Plan:</strong> {{ tx.decrypted_record.plan }}</p>
+
+          {% if tx.authorization.status == 'pending' %}
+            <form action="/edit_tx/{{ tx.record_id }}" method="get" style="display:inline;">
+              <input type="submit" value=" Edit">
+            </form>
+            <form action="/delete_tx/{{ tx.record_id }}" method="post" style="display:inline;" onsubmit="return confirm('Hapus transaksi ini?');">
+              <input type="submit" value=" Hapus">
+            </form>
+          {% endif %}
+        {% else %}
+          <p><em></em></p>
+        {% endif %}
+        <!-- Akhir dari penggantian -->
+      </div>
+    {% endfor %}
+  {% else %}
+    <p>Tidak ada transaksi dalam mempool.</p>
+  {% endif %}
+  <a href="/dashboard_dokter"> Kembali</a>
+</body>
+</html>

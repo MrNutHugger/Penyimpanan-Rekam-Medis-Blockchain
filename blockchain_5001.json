@@ -1,0 +1,12 @@
+[
+  {
+    "index": 0,
+    "merkle_root": null,
+    "validator_address": null,
+    "block_signature": null,
+    "transactions": [],
+    "timestamp": 0,
+    "prev_hash": "0",
+    "hash": "39fb9ecdda0f6c85669680b3f982cf0f73409685024191ddd32399b900dad505"
+  }
+]

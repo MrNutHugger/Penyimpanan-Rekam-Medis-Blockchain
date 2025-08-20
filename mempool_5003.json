@@ -1,0 +1,23 @@
+[
+  {
+    "authorization": {
+      "aes_key": "oW5iB+yvOfIlCaS//ymdb6Gc3jRtO3R9Wd/gz8Fh5sE=",
+      "patient_username": "pasienC",
+      "status": "pending"
+    },
+    "encryptedSymmetricKey": null,
+    "hash": "21ad9d9c2f665bbd90963ecb084fca67df600c90291e1ccb75e8a97830415e30",
+    "record_id": "f86dae11-92bd-4cbb-bc6f-7dcf0d3690ff",
+    "signature": "lhNMQIjMyUDIDVycmJAIK7Yz+jLnR/BHn7/uYQe85F9OJYpKWYJ4OEn1mp1jcEK9YdLZxfcrXVId4XzNvyT2tg==",
+    "signed_data": {
+      "encryptedMedicalRecordData": {
+        "ciphertext": "drFxL4YDaQMiMVh7ecsA07UfqaOPz0hHHj1hQvtuyu0NBoeTFKVUmwLDmC7OC0rd4KCE6IusveU3pfEN16t2rhYYOx41T2Gmthk9d7RnNol9Lgk4DrB6tqkXCaIeu5Ja0XJovhFUnV8CadQLrrw0dPrM/BzRy6Osd7eUw6q7Og==",
+        "nonce": "9WS0mHmWRlF8HqbGFKM1Aw==",
+        "tag": "NE6ffQSngbBYq8Ack6SYdQ=="
+      },
+      "patientAddress": "0xPASIENC"
+    },
+    "signerAddress": "0xDOKTERB",
+    "timestamp": 1754365928.695784
+  }
+]

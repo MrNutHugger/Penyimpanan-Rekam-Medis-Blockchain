@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>Input Rekam Medis</title></head>
+<body>
+  <h2>Input Rekam Medis</h2>
+  <form method="POST">
+    <label>Pasien:</label>
+    <select name="pasien">
+      <option value="pasienA">pasienA</option>
+      <option value="pasienB">pasienB</option>
+      <option value="pasienC">pasienC</option>
+    </select><br><br>
+
+    <label>Subjective:</label><br><textarea name="subjective"></textarea><br>
+    <label>Objective:</label><br><textarea name="objective"></textarea><br>
+    <label>Assessment:</label><br><textarea name="assessment"></textarea><br>
+    <label>Plan:</label><br><textarea name="plan"></textarea><br>
+    <input type="submit" value="Kirim">
+  </form>
+  <br><a href="/dashboard_dokter">Kembali</a>
+</body>
+</html>
